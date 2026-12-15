@@ -1,0 +1,6 @@
+interface:
+  display_name: "QFT 中文润色与物理审校"
+  short_description: "润色中文量子场论笔记，核验物理约定与推导衔接，保留项目 Typst 结构"
+  default_prompt: "使用 $qft-polish 润色当前章节，检查物理概念和论证衔接，保留现有符号约定，并说明实质性修正。"
+policy:
+  allow_implicit_invocation: true

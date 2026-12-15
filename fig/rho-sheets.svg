@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="370" viewBox="0 0 770 370">
+<defs>
+ <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#55444d"/></marker>
+ <g id="energy">
+  <path d="M20 87H341 M151 148V33" fill="none" stroke="#55444d" marker-end="url(#arrow)"/>
+  <path d="M151 87H332" stroke="#b83a63" stroke-width="3" stroke-dasharray="6 4"/>
+  <circle cx="151" cy="87" r="5" fill="white" stroke="#b83a63" stroke-width="2"/>
+  <text x="141" y="109" text-anchor="end">E<tspan dy="4" font-size="12">th</tspan></text><text x="283" y="110">Re E</text><text x="159" y="47">Im E</text>
+ </g>
+ <g id="pole" stroke="currentColor" stroke-width="3"><path d="M-5 -5L5 5M5 -5L-5 5"/></g>
+</defs>
+<rect width="770" height="370" rx="12" fill="#fffafb"/>
+<g font-family="LXGW Neo ZhiSong, Songti SC, serif" font-size="17" fill="#392934">
+ <g transform="translate(10 12)">
+  <text x="16" y="20" font-weight="bold">第一片 · 物理片</text><use href="#energy" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#energy"/>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#pole" transform="translate(86 87)" color="#285e70"/><text x="45" y="74" fill="#285e70">束缚态</text>
+  <text x="200" y="74" fill="#a22b51">物理区上沿</text>
+ </g>
+ <g transform="translate(10 192)">
+  <text x="16" y="20" font-weight="bold">第二片 · 非物理片</text><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#energy"/>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#pole" transform="translate(92 87)" color="#70518a"/><text x="40" y="74" fill="#70518a">虚态</text>
+  <path d="M244 87V116" stroke="#b83a63" stroke-dasharray="2 3"/><text x="232" y="77">E<tspan dy="4" font-size="12">R</tspan></text><text x="254" y="132" fill="#a22b51">−iΓ/2</text>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#pole" transform="translate(244 116)" color="#a22b51"/><text x="173" y="154" fill="#a22b51">共振态</text>
+ </g>
+ <path d="M370 18V350" stroke="#dfcdd3"/>
+ <g transform="translate(390 12)">
+  <text x="10" y="20" font-weight="bold">ρ(E) = 2k/E</text>
+  <rect x="12" y="43" width="341" height="134" rx="5" fill="#edf4f4"/><rect x="12" y="177" width="341" height="150" rx="5" fill="#f8ecf1"/>
+  <g stroke="#55444d" fill="none" marker-end="url(#arrow)"><path d="M24 177H345"/><path d="M158 313V51"/></g>
+  <text x="285" y="201">Re ρ</text><text x="169" y="69">Im ρ</text><text x="138" y="198">0</text>
+  <text x="26" y="68" fill="#285e70">物理片</text><text x="26" y="306" fill="#70518a">第二片</text>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#pole" transform="translate(158 106)" color="#285e70"/><text x="170" y="111" fill="#285e70">束缚态</text>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#pole" transform="translate(158 245)" color="#70518a"/><text x="89" y="252" fill="#70518a">虚态</text>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#pole" transform="translate(250 217)" color="#a22b51"/><text x="219" y="246" fill="#a22b51">共振态</text>
+ </g>
+</g></svg>

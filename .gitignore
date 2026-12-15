@@ -1,0 +1,16 @@
+# Typst 编译结果与预览
+/output/*
+!/output/pdf/
+/output/pdf/*
+!/output/pdf/.gitkeep
+/main.pdf
+/content/**/*.pdf
+/checks/*.pdf
+
+# 润色时使用的本地参考讲义
+/.agents/skills/qft-polish/references/source.pdf
+
+# 本机编辑器设置与 macOS 元数据
+/.vscode/
+.DS_Store
+._*
