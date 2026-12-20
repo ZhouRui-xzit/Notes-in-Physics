@@ -1,0 +1,597 @@
+{
+  "compiler": "typst 0.15.0 (3ae52774)",
+  "packages": [
+    "cetz/0.5.2",
+    "elembic/1.1.1",
+    "lilaq/0.6.0",
+    "oxifmt/1.0.0",
+    "physica/0.9.8",
+    "tiptoe/0.4.0",
+    "zero/0.6.1"
+  ],
+  "library": [
+    {
+      "volume": "I.1",
+      "title": "实数上的数学结构",
+      "english": "The Real Line and Calculus",
+      "subseries": "Mathematical Methods of Physics I",
+      "motif": "抛物线的内外逼近",
+      "tagline": "读数有间隔，路程能算准到哪一位？",
+      "version": "1.2.0",
+      "colors": [
+        "#254E3D",
+        "#53762F",
+        "#A54121",
+        "#F3F5E9",
+        "#DFE9CA",
+        "#AA7225"
+      ],
+      "id": "MMP-I",
+      "intro": 6,
+      "question": "只看速度表，能知道走了多远吗？",
+      "pages": 9,
+      "appendices": 0,
+      "chapters": 12,
+      "sections": 48,
+      "partCount": 4,
+      "samplePages": 8,
+      "links": [
+        48,
+        41
+      ],
+      "marks": [
+        15,
+        13
+      ],
+      "fallback": [
+        9,
+        8
+      ],
+      "probes": [
+        6.5625,
+        14.0625
+      ],
+      "starts": [
+        27,
+        32
+      ],
+      "equations": 18,
+      "numbered": 16,
+      "fractions": 14,
+      "contrast": {
+        "cover": 8.52,
+        "heading": 9.393,
+        "accent": 6.217,
+        "prose": 15.725,
+        "muted": 7.708,
+        "drawing": 3.704
+      },
+      "solutions": 3
+    },
+    {
+      "volume": "I.2",
+      "title": "微积分与代数学",
+      "english": "Calculus and Algebra",
+      "subseries": "Mathematical Methods of Physics II",
+      "motif": "振动弦的时间切片",
+      "tagline": "坐标的数目由允许的误差决定。",
+      "version": "1.2.0",
+      "colors": [
+        "#095962",
+        "#0B8580",
+        "#AC491E",
+        "#EFF6EF",
+        "#CFE9E2",
+        "#4F69AA"
+      ],
+      "id": "MMP-II",
+      "intro": 8,
+      "question": "一根弦需要多少个坐标？",
+      "pages": 11,
+      "appendices": 0,
+      "chapters": 24,
+      "sections": 96,
+      "partCount": 4,
+      "samplePages": 8,
+      "links": [
+        58,
+        41
+      ],
+      "marks": [
+        15,
+        13
+      ],
+      "fallback": [
+        11,
+        8
+      ],
+      "probes": [
+        0.010186434355117539,
+        0.007327558619712719,
+        0.04039521319975592
+      ],
+      "starts": [
+        30,
+        32
+      ],
+      "equations": 22,
+      "numbered": 20,
+      "fractions": 30,
+      "contrast": {
+        "cover": 7.298,
+        "heading": 8.025,
+        "accent": 5.636,
+        "prose": 15.725,
+        "muted": 7.708,
+        "drawing": 4.08
+      },
+      "solutions": 3
+    },
+    {
+      "volume": "I.3",
+      "title": "微分几何",
+      "english": "Differential Geometry",
+      "subseries": "Mathematical Methods of Physics III",
+      "motif": "角坐标的螺旋覆盖",
+      "tagline": "一条走回起点的路，能使角度增加多少？",
+      "version": "1.2.0",
+      "colors": [
+        "#413877",
+        "#5E62AF",
+        "#AB4B24",
+        "#F1F1F9",
+        "#DFE2F6",
+        "#209295"
+      ],
+      "id": "MMP-III",
+      "intro": 8,
+      "question": "走完一圈，势函数去了哪里？",
+      "pages": 11,
+      "appendices": 3,
+      "chapters": 21,
+      "sections": 96,
+      "partCount": 5,
+      "samplePages": 8,
+      "links": [
+        51,
+        41
+      ],
+      "marks": [
+        16,
+        13
+      ],
+      "fallback": [
+        11,
+        8
+      ],
+      "probes": [
+        1,
+        -0.9999899999999999
+      ],
+      "starts": [
+        30,
+        32
+      ],
+      "equations": 19,
+      "numbered": 17,
+      "fractions": 9,
+      "contrast": {
+        "cover": 9.087,
+        "heading": 10.21,
+        "accent": 5.58,
+        "prose": 15.725,
+        "muted": 7.708,
+        "drawing": 3.333
+      },
+      "solutions": 3
+    },
+    {
+      "volume": "II",
+      "title": "经典力学与场论",
+      "english": "Classical Mechanics and Field Theory",
+      "subseries": "",
+      "motif": "等固有时双曲线",
+      "tagline": "在两次相遇之间，哪只钟走得更快？",
+      "version": "1.2.0",
+      "colors": [
+        "#813818",
+        "#BE5E25",
+        "#016C70",
+        "#FAF1E5",
+        "#F3DCCC",
+        "#B17A2B"
+      ],
+      "id": "CM",
+      "intro": 8,
+      "question": "两次相遇之间，哪只钟走得快？",
+      "pages": 11,
+      "appendices": 0,
+      "chapters": 24,
+      "sections": 96,
+      "partCount": 5,
+      "samplePages": 8,
+      "links": [
+        52,
+        41
+      ],
+      "marks": [
+        16,
+        13
+      ],
+      "fallback": [
+        11,
+        8
+      ],
+      "probes": [
+        0.666666666666667,
+        0.32000000000000006,
+        0.47360000000000013
+      ],
+      "starts": [
+        29,
+        32
+      ],
+      "equations": 20,
+      "numbered": 18,
+      "fractions": 15,
+      "contrast": {
+        "cover": 7.475,
+        "heading": 8.359,
+        "accent": 6.212,
+        "prose": 15.725,
+        "muted": 7.708,
+        "drawing": 3.301
+      },
+      "solutions": 2
+    },
+    {
+      "volume": "III",
+      "title": "广义相对论",
+      "english": "General Relativity",
+      "subseries": "",
+      "motif": "Schwarzschild 赤道截面的嵌入",
+      "tagline": "在一间失重的实验室里测量引力。",
+      "version": "1.2.0",
+      "colors": [
+        "#212E55",
+        "#464E92",
+        "#9D491A",
+        "#F4F2EF",
+        "#D9DBF5",
+        "#B48142"
+      ],
+      "id": "GR",
+      "intro": 8,
+      "question": "关上舷窗，怎样发现地球？",
+      "pages": 11,
+      "appendices": 0,
+      "chapters": 24,
+      "sections": 96,
+      "partCount": 4,
+      "samplePages": 8,
+      "links": [
+        48,
+        41
+      ],
+      "marks": [
+        15,
+        13
+      ],
+      "fallback": [
+        11,
+        8
+      ],
+      "probes": [
+        0.8677685950413222,
+        0.9851853368415734
+      ],
+      "starts": [
+        30,
+        32
+      ],
+      "equations": 19,
+      "numbered": 17,
+      "fractions": 13,
+      "contrast": {
+        "cover": 11.845,
+        "heading": 13.236,
+        "accent": 6.174,
+        "prose": 15.725,
+        "muted": 7.708,
+        "drawing": 3.051
+      },
+      "solutions": 2
+    },
+    {
+      "volume": "IV",
+      "title": "量子力学",
+      "english": "Quantum Mechanics",
+      "subseries": "",
+      "motif": "高斯波包在不同时刻的密度",
+      "tagline": "位置的平移和时间的推移，能否产生同一个态？",
+      "version": "1.2.0",
+      "colors": [
+        "#562464",
+        "#8C4C9B",
+        "#996013",
+        "#F7F0F7",
+        "#EBDAF2",
+        "#406EB3"
+      ],
+      "id": "QM",
+      "intro": 8,
+      "question": "把波包移过去，还是等它走过去？",
+      "pages": 11,
+      "appendices": 0,
+      "chapters": 24,
+      "sections": 96,
+      "partCount": 4,
+      "samplePages": 8,
+      "links": [
+        56,
+        43
+      ],
+      "marks": [
+        15,
+        13
+      ],
+      "fallback": [
+        11,
+        8
+      ],
+      "probes": [
+        1.0000000000000002,
+        2.0000000000000004,
+        5.0
+      ],
+      "starts": [
+        32,
+        32
+      ],
+      "equations": 23,
+      "numbered": 21,
+      "fractions": 9,
+      "contrast": {
+        "cover": 10.241,
+        "heading": 11.463,
+        "accent": 5.202,
+        "prose": 15.725,
+        "muted": 7.708,
+        "drawing": 4.577
+      },
+      "solutions": 2
+    },
+    {
+      "volume": "V",
+      "title": "热力学与统计力学",
+      "english": "Thermodynamics and Statistical Mechanics",
+      "subseries": "",
+      "motif": "固定总能量下的态数分布",
+      "tagline": "热接触之后，两个盒子会怎样分能量？",
+      "version": "1.2.0",
+      "colors": [
+        "#852342",
+        "#BB3C54",
+        "#006B6E",
+        "#FCF0EC",
+        "#F6DCDD",
+        "#BF702C"
+      ],
+      "id": "SM",
+      "intro": 8,
+      "question": "热平衡是否意味着平分能量？",
+      "pages": 11,
+      "appendices": 0,
+      "chapters": 24,
+      "sections": 96,
+      "partCount": 4,
+      "samplePages": 8,
+      "links": [
+        49,
+        41
+      ],
+      "marks": [
+        15,
+        13
+      ],
+      "fallback": [
+        11,
+        8
+      ],
+      "probes": [
+        0.26890585288805535,
+        0.10924300273577248
+      ],
+      "starts": [
+        30,
+        32
+      ],
+      "equations": 20,
+      "numbered": 18,
+      "fractions": 13,
+      "contrast": {
+        "cover": 8.122,
+        "heading": 9.066,
+        "accent": 6.31,
+        "prose": 15.725,
+        "muted": 7.708,
+        "drawing": 3.378
+      },
+      "solutions": 2
+    },
+    {
+      "volume": "VI",
+      "title": "量子场论",
+      "english": "Quantum Field Theory",
+      "subseries": "",
+      "motif": "复动量平面上的极点与割线",
+      "tagline": "有些频率可以用来称量粒子。",
+      "version": "1.2.0",
+      "colors": [
+        "#173E79",
+        "#246DB9",
+        "#B64925",
+        "#EFF4FA",
+        "#D2E6F5",
+        "#078F8B"
+      ],
+      "id": "QFT",
+      "intro": 8,
+      "question": "一颗粒子在信号里留下什么？",
+      "pages": 11,
+      "appendices": 0,
+      "chapters": 24,
+      "sections": 96,
+      "partCount": 5,
+      "samplePages": 8,
+      "links": [
+        53,
+        41
+      ],
+      "marks": [
+        16,
+        13
+      ],
+      "fallback": [
+        11,
+        8
+      ],
+      "probes": [
+        0.8,
+        0.5
+      ],
+      "starts": [
+        28,
+        32
+      ],
+      "equations": 22,
+      "numbered": 20,
+      "fractions": 12,
+      "contrast": {
+        "cover": 9.488,
+        "heading": 10.492,
+        "accent": 5.291,
+        "prose": 15.725,
+        "muted": 7.708,
+        "drawing": 3.576
+      },
+      "solutions": 2
+    },
+    {
+      "volume": "VII",
+      "title": "共形场论与超对称",
+      "english": "Conformal Field Theory and Supersymmetry",
+      "subseries": "",
+      "motif": "反演下的正交圆族",
+      "tagline": "距离加倍时，关联为什么会变小？",
+      "version": "1.2.0",
+      "colors": [
+        "#64254D",
+        "#A43774",
+        "#116B77",
+        "#FBF0F4",
+        "#F4D9E9",
+        "#5658A5"
+      ],
+      "id": "CFT-SUSY",
+      "intro": 8,
+      "question": "距离加倍，关联还剩多少？",
+      "pages": 11,
+      "appendices": 0,
+      "chapters": 24,
+      "sections": 96,
+      "partCount": 4,
+      "samplePages": 8,
+      "links": [
+        52,
+        41
+      ],
+      "marks": [
+        15,
+        13
+      ],
+      "fallback": [
+        11,
+        8
+      ],
+      "probes": [
+        0.25,
+        0.0625
+      ],
+      "starts": [
+        28,
+        32
+      ],
+      "equations": 21,
+      "numbered": 19,
+      "fractions": 11,
+      "contrast": {
+        "cover": 9.862,
+        "heading": 10.974,
+        "accent": 6.189,
+        "prose": 15.725,
+        "muted": 7.708,
+        "drawing": 5.572
+      },
+      "solutions": 2
+    },
+    {
+      "volume": "VIII",
+      "title": "弦论与全息对偶",
+      "english": "String Theory and Holographic Duality",
+      "subseries": "",
+      "motif": "双曲平面上的测地线族",
+      "tagline": "能量的高低，用哪一只钟衡量？",
+      "version": "1.2.0",
+      "colors": [
+        "#0B5249",
+        "#147969",
+        "#B04727",
+        "#EDF5EF",
+        "#D1E8DC",
+        "#256BA6"
+      ],
+      "id": "String-AdS-CFT",
+      "intro": 8,
+      "question": "远处看去，哪一种运动算低能？",
+      "pages": 11,
+      "appendices": 0,
+      "chapters": 24,
+      "sections": 96,
+      "partCount": 4,
+      "samplePages": 8,
+      "links": [
+        53,
+        41
+      ],
+      "marks": [
+        15,
+        13
+      ],
+      "fallback": [
+        11,
+        8
+      ],
+      "probes": [
+        0.8408964152537146
+      ],
+      "starts": [
+        28,
+        32
+      ],
+      "equations": 19,
+      "numbered": 17,
+      "fractions": 17,
+      "contrast": {
+        "cover": 8.159,
+        "heading": 9.062,
+        "accent": 5.561,
+        "prose": 15.725,
+        "muted": 7.708,
+        "drawing": 4.749
+      },
+      "solutions": 2
+    }
+  ],
+  "boundaries": 41
+}
